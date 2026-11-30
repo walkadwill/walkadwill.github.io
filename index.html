@@ -3,73 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>walkadwill</title>
-<meta name="description" content="Small, calm things to play with. Home of Halves, the colour-splitting art toy.">
-<meta property="og:title" content="walkadwill">
-<meta property="og:description" content="Small, calm things to play with. Home of Halves.">
+<title>Adam Walker</title>
+<meta name="description" content="Things Adam Walker is making: toys for colour and sound, music tools, and a few projects still on the bench.">
+<meta property="og:title" content="Adam Walker">
+<meta property="og:description" content="Toys for colour and sound, music tools, and a few projects still on the bench.">
 <meta property="og:image" content="https://walkadwill.github.io/img/halves-hero.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e4572e'/%3E%3Ccircle cx='48' cy='16' r='14' fill='%233b82f6'/%3E%3Ccircle cx='16' cy='48' r='14' fill='%23f2c14e'/%3E%3Ccircle cx='48' cy='48' r='14' fill='%234caf50'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314161a'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23f1ede6'%3EAW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--night:#0b0c0e;--sheet:#17191d;--ink:#eceef1;--muted:#8e959e;--rule:#2b2f36;--focus:#8fb3ea}
+:root{
+  --bg:#101114; --panel:#181a1f; --panel2:#1e2127; --ink:#f1ede6; --soft:#c7c3bb; --muted:#8d8a84; --rule:#2a2d33;
+  --red:#e4572e; --blue:#3b82f6; --yellow:#f2c14e; --green:#4caf50; --focus:#9fc0f0;
+}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--focus)}
-.wrap{max-width:880px;margin:0 auto;padding:56px 20px 40px}
-header{display:flex;align-items:center;gap:14px;margin-bottom:48px}
-.mark{display:grid;grid-template-columns:1fr 1fr;gap:3px;width:34px;height:34px}
-.mark i{border-radius:50%}
-.mark i:nth-child(1){background:#e4572e}.mark i:nth-child(2){background:#3b82f6}.mark i:nth-child(3){background:#f2c14e}.mark i:nth-child(4){background:#4caf50}
-header b{font-size:20px;letter-spacing:.02em}
-h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0 0 14px;font-weight:650}
-.lede{color:var(--muted);font-size:19px;margin:0 0 44px;max-width:36em}
-.card{background:var(--sheet);border:1px solid var(--rule);border-radius:18px;overflow:hidden}
-.card>a.hero{display:block}
-.card>a.hero img{display:block;width:100%;height:auto;aspect-ratio:1600/640;object-fit:cover}
-.body{padding:26px 26px 28px}
-.body h2{margin:0 0 6px;font-size:26px}
-.body p{margin:0 0 18px;color:#c9ced5}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 22px}
-.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
-.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{display:inline-block;background:var(--ink);color:var(--night);text-decoration:none;font-weight:650;padding:12px 22px;border-radius:999px}
-.btn:focus-visible,.ghost:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.ghost{color:var(--ink);text-decoration:none;padding:12px 16px;border:1px solid var(--rule);border-radius:999px}
-.tags{color:var(--muted);font-size:14px;margin-top:18px}
-footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--rule);color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 22px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.serif{font-family:Fraunces,Georgia,serif}
+
+/* intro */
+.intro{padding:88px 0 64px}
+.intro h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.02em;margin:0 0 22px}
+.intro p{font-size:clamp(18px,2.3vw,21px);color:var(--soft);max-width:30em;margin:0}
+.intro p + p{margin-top:12px;color:var(--muted);font-size:17px}
+
+/* section heads */
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--rule);padding-top:22px;margin:0 0 26px}
+.head h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:28px;margin:0}
+.head span{color:var(--muted);font-size:14px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:72px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-3px);border-color:#3a3e46}
+a.card:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.art{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--panel2)}
+.art img{width:100%;height:100%;object-fit:cover;display:block}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.txt{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.txt h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.txt p{margin:0 0 16px;color:var(--soft);font-size:15.5px;flex:1}
+.meta{font-size:13.5px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.go{color:var(--ink);font-weight:500}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+.live{background:var(--green)}
+.wip{background:var(--yellow)}
+
+/* bench cards are quieter */
+.bench .card{background:transparent}
+.paper{background:#efe8dc;display:grid;place-items:center}
+.paper .serif{color:#3b342b;font-size:clamp(20px,2.4vw,26px);text-align:center;line-height:1.25;padding:0 18px}
+.paper small{display:block;font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7c7062;margin-top:10px}
+
+footer{border-top:1px solid var(--rule);padding:26px 0 48px;color:var(--muted);font-size:14.5px;display:flex;flex-wrap:wrap;gap:10px 24px}
 footer a{color:var(--muted)}
-@media (max-width:520px){.wrap{padding:36px 16px 32px}header{margin-bottom:36px}.body{padding:20px 18px 22px}.lede{font-size:17px;margin-bottom:32px}}
+
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .intro{padding:56px 0 44px}
+  .grid{grid-template-columns:1fr;gap:16px;margin-bottom:52px}
+  .head h2{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.pulse{animation:draw 6s ease-in-out infinite alternate}
+@keyframes draw{from{stroke-dashoffset:0}to{stroke-dashoffset:-60}}
+.spin{transform-origin:50% 50%;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>walkadwill</b></header>
 
-  <h1>Small, calm things to play with.</h1>
-  <p class="lede">Toys for colour, shape and sound that run in your browser. No accounts, no ads, nothing to sign up for.</p>
+  <section class="intro">
+    <h1>Adam Walker</h1>
+    <p>I make small things for colour, sound and family. Some you can play with now. Others are still on the bench.</p>
+  </section>
 
-  <article class="card">
-    <a class="hero" href="/halves/"><img src="img/halves-hero.png" width="1600" height="640" alt="A Halves picture: circles of every size in red, blue, yellow and green, split down from big discs to dust"></a>
-    <div class="body">
-      <h2>Halves</h2>
-      <p>Tap a shape and it splits into four, each half as wide. Keep going, down twelve sizes from big discs to dust. Every shape is a note, so the picture plays its own groove. Seven shapes, dozens of palettes, and a mode where it plays by itself.</p>
-      <div class="strip">
-        <img src="img/made-reef.jpg" alt="A Reef palette quilt of quartered circles" loading="lazy">
-        <img src="img/sample-nested.png" alt="Nested circles" loading="lazy">
-        <img src="img/sample-blocks.png" alt="Blocks in primary colours" loading="lazy">
+  <div class="head"><h2>Play with these</h2><span>Free, in your browser</span></div>
+  <div class="grid">
+
+    <a class="card" href="/halves/">
+      <div class="art"><img src="img/halves-card.jpg" alt="A Halves picture of circles in red, blue, yellow and green, split down from big discs to dust"></div>
+      <div class="txt">
+        <h3>Halves</h3>
+        <p>Tap a shape and it splits in four. Keep going and a picture grows under your fingers, and every shape plays a note.</p>
+        <div class="meta"><span class="dot live"></span>Live · phone, tablet or computer · <span class="go">Play →</span></div>
       </div>
-      <div class="actions">
-        <a class="btn" href="/halves/">▶ Play Halves</a>
-        <a class="ghost" href="https://github.com/walkadwill/halves">How it's made</a>
+    </a>
+
+    <a class="card" href="https://github.com/walkadwill/XOne-K2-Strudel-Desk">
+      <div class="art"><img src="img/k2-card.jpg" alt="Control overlay for the Xone:K2: drums, bass, chords and lead, each with filter, reverb and echo"></div>
+      <div class="txt">
+        <h3>Strudel Desk</h3>
+        <p>Play live-coded music from an Allen &amp; Heath Xone:K2 DJ controller, with 16 tracks that blend like records. The first K2 mapping for Strudel we could find.</p>
+        <div class="meta"><span class="dot live"></span>Open source · <span class="go">See it →</span></div>
       </div>
-      <div class="tags">Phone, tablet or computer · works offline once opened · free</div>
+    </a>
+
+    <a class="card" href="https://github.com/walkadwill/google-docs-comment-and-suggestion-exporter">
+      <div class="art">
+        <svg viewBox="0 0 320 200" role="img" aria-label="A document's comments flowing into a spreadsheet">
+          <rect width="320" height="200" fill="#1e2127"/>
+          <rect x="28" y="30" width="110" height="140" rx="8" fill="#f1ede6"/>
+          <g fill="#c9c2b6"><rect x="42" y="48" width="78" height="6" rx="3"/><rect x="42" y="62" width="64" height="6" rx="3"/><rect x="42" y="76" width="82" height="6" rx="3"/><rect x="42" y="104" width="70" height="6" rx="3"/><rect x="42" y="118" width="80" height="6" rx="3"/><rect x="42" y="146" width="56" height="6" rx="3"/></g>
+          <rect x="40" y="73" width="86" height="12" rx="3" fill="#f2c14e" opacity=".55"/>
+          <rect x="40" y="115" width="60" height="12" rx="3" fill="#4caf50" opacity=".45"/>
+          <path d="M150 100 h30" stroke="#8d8a84" stroke-width="3" stroke-linecap="round"/><path d="M174 92 l10 8 -10 8" fill="none" stroke="#8d8a84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="196" y="40" width="100" height="120" rx="8" fill="#14161a" stroke="#3a3e46"/>
+          <g stroke="#2f333a"><path d="M196 64h100M196 88h100M196 112h100M196 136h100M230 40v120M262 40v120"/></g>
+          <rect x="197" y="65" width="99" height="22" fill="#f2c14e" opacity=".22"/><rect x="197" y="113" width="99" height="22" fill="#4caf50" opacity=".2"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <h3>Docs Comment Exporter</h3>
+        <p>Pulls every comment, suggestion and edit out of a Google Doc into one sheet, so a heavy round of redlines can be reviewed in one place.</p>
+        <div class="meta"><span class="dot live"></span>Open source · <span class="go">See it →</span></div>
+      </div>
+    </a>
+  </div>
+
+  <div class="head"><h2>On the bench</h2><span>In progress</span></div>
+  <div class="grid bench">
+
+    <div class="card">
+      <div class="art">
+        <svg viewBox="0 0 320 200" role="img" aria-label="A busy heartbeat line easing into a slow, calm wave">
+          <rect width="320" height="200" fill="#151a24"/>
+          <path class="pulse" d="M0 110 L30 110 L38 70 L46 150 L54 104 L70 110 L96 110 L103 80 L110 138 L117 106 L134 110 C160 110 170 90 190 90 S220 130 245 130 S280 96 320 100" fill="none" stroke="#9fc0f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="320 12"/>
+          <circle cx="262" cy="52" r="16" fill="#f1ede6" opacity=".9"/><circle cx="270" cy="46" r="15" fill="#151a24"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <h3>Wind Down</h3>
+        <p>Music that listens to your heart. Live heart rate steers a calming mix from your own library, easing you toward sleep.</p>
+        <div class="meta"><span class="dot wip"></span>In progress</div>
+      </div>
     </div>
-  </article>
+
+    <div class="card">
+      <div class="art">
+        <svg viewBox="0 0 320 200" role="img" aria-label="A pocket DJ player's jog wheel, turning">
+          <rect width="320" height="200" fill="#1c1d21"/>
+          <rect x="96" y="22" width="128" height="156" rx="22" fill="#2a2c31" stroke="#3b3e45"/>
+          <rect x="114" y="38" width="92" height="30" rx="5" fill="#0e1a14"/>
+          <text x="160" y="58" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#6fe39a">122.0 BPM</text>
+          <g class="spin"><circle cx="160" cy="124" r="40" fill="#17181b" stroke="#4a4d55" stroke-width="2"/><circle cx="160" cy="124" r="30" fill="none" stroke="#33363c" stroke-dasharray="3 6" stroke-width="6"/><rect x="157" y="86" width="6" height="14" rx="2" fill="#e4572e"/></g>
+          <circle cx="160" cy="124" r="10" fill="#2a2c31"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <h3>Pacemaker Revival</h3>
+        <p>Bringing a much-loved pocket DJ player from 2008 back to life, long after its maker stopped supporting it.</p>
+        <div class="meta"><span class="dot wip"></span>Reverse engineering</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="art paper"><div class="serif">A painter's life's work, gathered in one place<small>Jane Walker</small></div></div>
+      <div class="txt">
+        <h3>Jane Walker Art</h3>
+        <p>A new home and full catalogue for my mother's paintings and illustrations, fifty years of them.</p>
+        <div class="meta"><span class="dot wip"></span>Coming 2027</div>
+      </div>
+    </div>
+  </div>
 
   <footer>
+    <a href="https://github.com/walkadwill">GitHub</a>
     <a href="privacy.html">Privacy</a>
-    <a href="https://github.com/walkadwill/halves/issues">Report a problem or suggest an idea</a>
-    <span>© 2026 walkadwill</span>
+    <span>© 2026 Adam Walker</span>
   </footer>
 </div>
 </body>
