@@ -1,3 +1,3 @@
 # walkadwill.github.io
 
-Home page for [Halves](https://walkadwill.github.io/halves/) and its privacy policy.
+Adam Walker: things I make. Home of [Halves](https://walkadwill.github.io/halves/) and its privacy policy.
