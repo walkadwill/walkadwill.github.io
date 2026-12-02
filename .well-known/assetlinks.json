@@ -1,11 +1,17 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.walkadwill.halves",
-    "sha256_cert_fingerprints": [
-      "7D:B3:BE:C5:9F:84:65:A9:E9:CD:DE:5F:F2:9C:82:89:47:70:77:F8:8A:05:53:B6:EE:16:35:2B:2A:45:A1:3D",
-      "53:3D:F9:15:87:62:37:88:E3:10:15:E6:5F:7F:A1:0C:79:EA:55:32:95:00:34:CF:43:8D:F9:E0:82:AC:50:19"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.walkadwill.halves",
+      "sha256_cert_fingerprints": [
+        "7D:B3:BE:C5:9F:84:65:A9:E9:CD:DE:5F:F2:9C:82:89:47:70:77:F8:8A:05:53:B6:EE:16:35:2B:2A:45:A1:3D",
+        "5B:8A:26:C2:20:10:16:3E:AE:57:4C:BF:5B:65:A0:65:20:BB:01:56:DC:AE:F2:50:F4:01:E2:1B:65:FF:B6:D2",
+        "83:A9:65:D9:A8:77:3F:6A:B0:47:B4:97:61:74:F9:15:DE:8A:BD:4C:0D:49:27:B3:36:5C:57:45:3C:AA:00:27",
+        "53:3D:F9:15:87:62:37:88:E3:10:15:E6:5F:7F:A1:0C:79:EA:55:32:95:00:34:CF:43:8D:F9:E0:82:AC:50:19"
+      ]
+    }
   }
-}]
+]
