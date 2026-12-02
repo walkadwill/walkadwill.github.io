@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.walkadwill.halves",
+    "sha256_cert_fingerprints": [
+      "7D:B3:BE:C5:9F:84:65:A9:E9:CD:DE:5F:F2:9C:82:89:47:70:77:F8:8A:05:53:B6:EE:16:35:2B:2A:45:A1:3D",
+      "53:3D:F9:15:87:62:37:88:E3:10:15:E6:5F:7F:A1:0C:79:EA:55:32:95:00:34:CF:43:8D:F9:E0:82:AC:50:19"
+    ]
+  }
+}]
